@@ -1,0 +1,24 @@
+:root {
+  color-scheme: light;
+  --paper: #F6F4EF;
+  --white: #FFFFFF;
+  --ink: #1A1B1E;
+  --muted: #5E625B;
+  --faint: #E8E4DA;
+  --rule: #DDD9CE;
+  --green: #365241;
+  --accent: #365241;
+  --tint: #EDF1EA;
+  --sage: #E6ECE3;
+  --sand: #F0ECE3;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+  --serif: "Songti SC", STSong, "Noto Serif CJK SC", "SimSun", serif;
+  --shadow: 0 22px 70px #312C2012;
+  --shell: 1120px;
+  --header-height: 72px;
+  --radius: 20px;
+  font-family: var(--sans);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  background: var(--paper);
+}
