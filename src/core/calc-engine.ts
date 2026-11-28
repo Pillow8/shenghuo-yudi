@@ -110,9 +110,9 @@ export function baselineIncome(totalExpenses: number): number {
 }
 
 export const expenseBreakdown = [
-  { key: 'housing', label: '住房', color: '#4F6955' },
-  { key: 'base', label: '基本开销', color: '#B38255' },
-  { key: 'burdens', label: '专项负担', color: '#A17D8B' },
+  { key: 'housing', label: '住房', color: '#0071E3' },
+  { key: 'base', label: '基本开销', color: '#FF9500' },
+  { key: 'burdens', label: '专项负担', color: '#AF52DE' },
 ] as const;
 
 export function calculate(state: CalcState) {

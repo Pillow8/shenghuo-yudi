@@ -11,10 +11,10 @@ export const statusLabels = {
 } satisfies Record<keyof StatusBars, string>;
 
 export const quadrants = [
-  { label: '钱够·心稳', accent: '#2D6A4F', tint: '#F0F5F2' },
-  { label: '钱够·心悬', accent: '#B45309', tint: '#FAF4EE' },
-  { label: '钱紧·心稳', accent: '#3B5B8A', tint: '#F0F3F8' },
-  { label: '钱紧·心悬', accent: '#8E3B59', tint: '#F8F1F4' },
+  { label: '钱够·心稳', accent: '#0071E3', tint: '#F0F7FF' },
+  { label: '钱够·心悬', accent: '#D97706', tint: '#FFF8EE' },
+  { label: '钱紧·心稳', accent: '#5856D6', tint: '#F4F3FF' },
+  { label: '钱紧·心悬', accent: '#D9385A', tint: '#FFF2F5' },
 ] as const;
 
 export interface Archetype {

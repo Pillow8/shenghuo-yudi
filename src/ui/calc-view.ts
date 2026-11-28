@@ -306,7 +306,7 @@ export function mountCalculator(root: HTMLElement): () => void {
 
   function refreshLocation(): void {
     text('city-name', city.name);
-    text('listing-reference', `挂牌租金参考 ${yuan(city.listingRent)} / 月 · 约 45 ㎡`);
+    text('listing-reference', `挂牌租金参考 ${yuan(city.listingRent)}/月 · 约45㎡`);
     element<HTMLAnchorElement>('listing-source').href = city.listingSource;
     text('listing-source', `中国房价行情 · ${city.listingMonth}样本`);
     for (const button of root.querySelectorAll<HTMLButtonElement>('[data-housing]')) {

@@ -42,8 +42,8 @@ describe('public copy guard', () => {
       '悬心钓鱼佬', '空窗漂流者', '双线熬渡人', '薄冰赶路人',
     ]);
     expect(quadrants.map(({ label, accent, tint }) => [label, accent, tint])).toEqual([
-      ['钱够·心稳', '#2D6A4F', '#F0F5F2'], ['钱够·心悬', '#B45309', '#FAF4EE'],
-      ['钱紧·心稳', '#3B5B8A', '#F0F3F8'], ['钱紧·心悬', '#8E3B59', '#F8F1F4'],
+      ['钱够·心稳', '#0071E3', '#F0F7FF'], ['钱够·心悬', '#D97706', '#FFF8EE'],
+      ['钱紧·心稳', '#5856D6', '#F4F3FF'], ['钱紧·心悬', '#D9385A', '#FFF2F5'],
     ]);
     archetypes.forEach((profile, index) => {
       expect(profile.id).toBe(index + 1);

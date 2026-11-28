@@ -7,16 +7,16 @@ import { openModal } from './modals';
 type Totals = ReturnType<typeof calculate>;
 type Draw = (context: CanvasRenderingContext2D, privateMode: boolean) => void;
 
-const paper = '#F6F4EF';
+const paper = '#F5F5F7';
 const white = '#FFFFFF';
-const ink = '#1A1B1E';
-const subdued = '#5E625B';
-const line = '#E8E4DA';
-const green = '#47624E';
+const ink = '#1D1D1F';
+const subdued = '#6E6E73';
+const line = '#E5E5EA';
+const green = '#0071E3';
 const faces = {
-  body: '"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif',
-  display: '"Songti SC","STSong","Noto Serif CJK SC",serif',
-  numbers: 'ui-monospace,"SF Mono",Menlo,Consolas,monospace',
+  body: '"SF Pro Text",-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif',
+  display: '"SF Pro Display",-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif',
+  numbers: '"SF Pro Display",-apple-system,"PingFang SC",ui-monospace,Menlo,sans-serif',
 };
 type Face = keyof typeof faces;
 const noLineStart = /^[，。！？、：；）】》」』〕〉…％]/u;
@@ -125,8 +125,8 @@ function paperFrame(ctx: CanvasRenderingContext2D): void {
   ctx.textBaseline = 'middle';
   ctx.fillStyle = paper;
   ctx.fillRect(0, 0, 560, 840);
-  card(ctx, 24, 24, 512, 792, 24, white, line);
-  card(ctx, 52, 50, 22, 22, 7, green);
+  card(ctx, 24, 24, 512, 792, 26, white, line);
+  card(ctx, 52, 50, 22, 22, 6, ink);
   ctx.strokeStyle = white;
   ctx.lineWidth = 1.2;
   ctx.beginPath();
@@ -238,10 +238,10 @@ function drawCalc(ctx: CanvasRenderingContext2D, city: string, income: number, t
   label(ctx, city, 51, 174, 53, ink, 700, 'display');
 
   if (privateMode) {
-    card(ctx, 52, 226, 456, 228, 15, '#F0F5F2');
-    label(ctx, '结余率', 72, 263, 17, green, 650);
+    card(ctx, 52, 226, 456, 228, 18, '#F0F7FF');
+    label(ctx, '结余率', 72, 263, 17, green, 600);
     fitLabel(ctx, totals.rateLabel, 70, 332, 415, 58, ink, 700, 'numbers');
-    label(ctx, totals.cushion, 72, 413, 19, green, 650);
+    label(ctx, totals.cushion, 72, 413, 19, green, 600);
   } else {
     const metrics = [
       ['每月到手收入', amount(income)], ['每月总支出', amount(totals.total)],
@@ -250,11 +250,11 @@ function drawCalc(ctx: CanvasRenderingContext2D, city: string, income: number, t
     metrics.forEach(([title, value], index) => {
       const x = 52 + index % 2 * 232;
       const y = 220 + Math.floor(index / 2) * 94;
-      card(ctx, x, y, 224, 82, 12, '#F0F5F2');
-      label(ctx, title, x + 15, y + 21, 14, green, 650);
+      card(ctx, x, y, 224, 82, 14, '#F5F5F7');
+      label(ctx, title, x + 15, y + 21, 14, subdued, 500);
       fitLabel(ctx, value, x + 14, y + 54, 196, 28, ink, 700, 'numbers');
     });
-    label(ctx, totals.cushion, 52, 424, 17, green, 650);
+    label(ctx, totals.cushion, 52, 424, 17, green, 600);
   }
 
   label(ctx, '支出构成', 52, 498, 22, ink, 700);
