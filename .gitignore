@@ -1,3 +1,32 @@
+# Dependencies
 node_modules/
+
+# Build & deploy outputs
 dist/
+.wrangler/
+coverage/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*credentials*
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS & editor caches
 .DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
